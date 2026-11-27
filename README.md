@@ -83,7 +83,7 @@ A collaborative road-safety project focused on helping users understand road con
 
 **Tech:** Python · FastAPI · PostgreSQL/PostGIS · Flutter
 
-[View Repository](shreyaaipanjiguli/Pharous-RoadSafety)
+[View Repository](https://github.com/shreyaaipanjiguli/Pharous-RoadSafety)
 
 ### 3. Smart Waste Management
 
