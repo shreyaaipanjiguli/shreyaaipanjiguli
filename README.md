@@ -24,7 +24,7 @@
 
 ---
 
-## 🌱 About Me
+##  About Me
 
 I'm a Computer Science Engineering student interested in software development, problem solving, and building technology that solves practical problems.
 
@@ -83,7 +83,7 @@ A collaborative road-safety project focused on helping users understand road con
 
 **Tech:** Python · FastAPI · PostgreSQL/PostGIS · Flutter
 
-[View Repository](https://github.com/bindu-yogesh/Pharos)
+[View Repository](shreyaaipanjiguli/Pharous-RoadSafety)
 
 ### 3. Smart Waste Management
 
