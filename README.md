@@ -138,7 +138,6 @@ A collaborative hackathon prototype exploring a healthcare-focused concept throu
   <br/>
   <i>Delivering little bits of magic, one commit at a time. ✨</i>
 </p>
-
 ---
 
 <p align="center">
