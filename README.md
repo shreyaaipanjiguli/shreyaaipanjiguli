@@ -123,6 +123,14 @@ A collaborative hackathon prototype exploring a healthcare-focused concept throu
   </a>
 </p>
 
+<h2 align="center">🦉 My Coding Companion</h2>
+
+<p align="center">
+  <img src="assets/hedwig.png" width="150" alt="Hedwig - my coding companion"/>
+  <br/>
+  <i>Delivering little bits of magic, one commit at a time. ✨</i>
+</p>
+
 ## 📈 Contribution Activity
 
 <p align="center">
